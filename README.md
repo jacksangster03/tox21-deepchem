@@ -44,3 +44,9 @@ Results come from the saved notebook outputs. Re-running retrains the network an
 ## Author
 
 Jack Sangster, Imperial College London / IE University
+
+## Licence
+
+The notebook and code in this repository are released under the [MIT License](LICENSE).
+
+The Tox21 dataset is not included. The notebook downloads it at run time through DeepChem's MoleculeNet loader, and it remains under the terms of its original publishers. DeepChem itself is MIT-licensed.
